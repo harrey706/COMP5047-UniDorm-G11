@@ -7,3 +7,8 @@ only authorised weirdoes should access inspection records
 data must be encrypted when synchronised
 All wardens should only access buildings they are authorise to inspect 
 
+Performance
+The text and checklist answers should save within 2 to 3 seconds
+Photos should save within 5 seconds
+Synchronisation should start in within 10 seances of reconnecting to the internet if the internet Is back up 
+the system should be able to display clearly when data is ready to sync or when the data is saved 
