@@ -11,7 +11,8 @@ These are the security measures that the warden app must include to protect pers
 The data for the inspection must be encrypted when stored on a device locally on a device in which helps protect information in case a device has been reported lost or stolen
 the wardens must log in before being able to access inspection records as it ensures that only authorised users are able to use the system.
 the data of the system must be encrypted when the synchronisation with the server is being executed, this is for preventing unauthorised access
-The warden should not be able to access buildings and records
+The warden should not be able to access buildings and records in which they do not have authorisation or permission to view
+The warden system should be able to record key actions such as creating or updating inspection or even synchronisation of inspections, by doing this can greatly magnify suspicious activity identification 
 
 
 
