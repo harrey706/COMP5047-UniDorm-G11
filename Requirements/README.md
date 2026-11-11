@@ -6,6 +6,7 @@ Therefore the warden must be able to save files and documents when connnection o
 **Security and Privacy**
 The inspection records might contain sensible information about the buildings of the university such as maintenance problems and safety issues therefore the system must be able to protect these informations from unauthorised access. 
 These are the security measures that the warden app must include to protect personal information.
+The data for the inspection must be encrypted when stored on a device locally 
 
 
 
