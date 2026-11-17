@@ -23,3 +23,13 @@ Before saving locally, the system must be able to check that the device in which
 The process of synchronisation should start in within 5 seconds after there is a clear and stable internet connection
 The system should have an UI in which clearly displays the the inspection has been saved and also when synchronisation is executing
 Lastly, in order for the wardens to work at full efficiency, the synchronisation should happens in the background as it should not disturb the wardens.
+
+**App Reliability**
+
+When the connection is unstable, I expect the app to work correctly as the wardens should not lost the information of their inspection if the connection ceases to work.
+by doing so the system must allow wardens to save all the details of the inspection even without internet connection
+The device should retain the inspection data if the application crashes as well as if the internet isn't available
+If a warden uploads a file and for some reason the file fails to upload, then the system must automatically retry synchronisation without any human interaction.
+If a warden happens to upload the same inspection twice then the system must prevent it by identifying if the exact same inspection has been uploaded once
+If a warden happens to forget to synchronise, the application should identify inspection in which have not yet synchronised and ping the wardens about it 
+Lastly, if multiple wardens happen to change an inspection or if the same. inspection has been changed on different devices, the system should display the conflict in a log and possibly ping the wardens about the matter 
