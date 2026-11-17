@@ -14,5 +14,12 @@ the data of the system must be encrypted when the synchronisation with the serve
 The warden should not be able to access buildings and records in which they do not have authorisation or permission to view
 The warden system should be able to record key actions such as creating or updating inspection or even synchronisation of inspections, by doing this can greatly magnify suspicious activity identification 
 
+**App performance**
 
-
+The system in within this app should be able to quickly respond in a way that wardens can complete inspections without the need of unnecessary delays which is crucial when working in areas with little or no internet access. 
+For this reason I have made a list of requirements in which my application should follow:
+All the texts as well as the checklist must be able to be saved locally when the warden submits the file
+Before saving locally, the system must be able to check that the device in which the data has been saved upon has enough storage
+The process of synchronisation should start in within 5 seconds after there is a clear and stable internet connection
+The system should have an UI in which clearly displays the the inspection has been saved and also when synchronisation is executing
+Lastly, in order for the wardens to work at full efficiency, the synchronisation should happens in the background as it should not disturb the wardens.
