@@ -37,3 +37,10 @@ Lastly, if multiple wardens happen to change an inspection or if the same. inspe
 **App scalability** 
 
 As the institute grows, the application must be able to handle a higher number of users and inspection records in order to hold more incoming students. furthermore the application should also continue to work when wardens synchronise their inspection contemporaneously 
+The system should be able to support various wardens uploading inspection record at the same time as well as allowing additional university buildings and halls to be added without reworking the system 
+The capacity of the storage should exponentially increase as more inspection photos and records are collected.
+
+**References**
+
+Information Commissioner's Office (ICO) (n.d.) A guide to data security. Available at: https://ico.org.uk/for-organisations/uk-GDPR-guidance-and-resources/security/a-guide-to-data-security/
+OWASP (2023) OWASP API Security Top 10 – 2023. Available at: https://api-security.owasp.org/editions/2023/en/0x00-header/
