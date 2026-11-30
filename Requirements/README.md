@@ -33,3 +33,7 @@ If a warden uploads a file and for some reason the file fails to upload, then th
 If a warden happens to upload the same inspection twice then the system must prevent it by identifying if the exact same inspection has been uploaded once
 If a warden happens to forget to synchronise, the application should identify inspection in which have not yet synchronised and ping the wardens about it 
 Lastly, if multiple wardens happen to change an inspection or if the same. inspection has been changed on different devices, the system should display the conflict in a log and possibly ping the wardens about the matter 
+
+**App scalability** 
+
+As the institute grows, the application must be able to handle a higher number of users and inspection records in order to hold more incoming students. furthermore the application should also continue to work when wardens synchronise their inspection contemporaneously 
